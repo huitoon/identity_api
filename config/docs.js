@@ -12,7 +12,7 @@ module.exports = {
         legal: {
             description: "Legal identity used for official and administrative purposes",
             example_attributes: {
-                legal_name: "Jane Elizabeth Smith",
+                legal_name: "Jaden Smith",
                 date_of_birth: "1990-05-15",
                 nationality: "British",
                 id_number: "AB123456C",
@@ -24,7 +24,7 @@ module.exports = {
             example_attributes: {
                 job_title: "Software Engineer",
                 company: "Tech Corp",
-                linkedin: "linkedin.com/in/janesmith",
+                linkedin: "linkedin.com/in/jadensmith",
                 skills: ["JavaScript", "Node.js", "MySQL"],
                 years_experience: 5
             }
@@ -32,10 +32,10 @@ module.exports = {
         social: {
             description: "Social identity used in personal and online contexts",
             example_attributes: {
-                username: "jane_s",
-                pronouns: "she/her",
+                username: "jaden",
+                pronouns: "he/him",
                 bio: "Coffee lover and coder",
-                website: "janesmith.dev",
+                website: "jadensmith.dev",
                 interests: ["music", "hiking", "photography"]
             }
         },
@@ -45,8 +45,8 @@ module.exports = {
                 institution: "University of London",
                 degree: "BSc Computer Science",
                 field_of_study: "Computer Science",
-                student_id: "CS2024001",
-                graduation_year: 2024
+                student_id: "CS2026123",
+                graduation_year: 2026
             }
         }
     },
